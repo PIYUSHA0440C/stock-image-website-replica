@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height: 70%;
+    width: 100%;
+}
+#main #nav-bar{
+    height: 10%;
+    width: 100%;;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 10px;
+}
+#nav-bar a{
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+#nav-bar h2{
+    font-size: 40px;
+}
+#parent{
+    height: 90%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 25px;
+}
+#child1{
+    height: 100%;
+    width: 45%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5%;
+    align-items: center;
+}
+#child1 h2{
+    font-size: 40px;
+    font-weight: bolder;
+}
+#child2{
+    height: 90%;
+    width: 45%;
+    overflow: hidden;
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px 0px;
+}
+#child2 .card{
+    height: 100%;
+    width: 100%;
+}
+
+
+#main_second{
+    height: 50%;
+    width: 100%;
+    padding: 20px 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    row-gap: 30px;
+}
+
+.card{
+    height: 300px;
+    width: 200px;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+    cursor: zoom-in;
+}
+
+.card img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    position: absolute;
+    z-index: 1;
+
+}
+.card .cover{
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.503),transparent,rgba(0, 0, 0, 0.503));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    z-index: 0;
+    transition: all ease-in-out 0.4s;
+}
+
+.top{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 10px;
+}
+.bottom{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 10px;
+}
+.bottom #bottom-right{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 5%;
+    align-items: flex-end;
+}
+.cover h4, h3{
+    color: white;
+    cursor: pointer;
+    
+}
+
+.card:hover .cover{
+    z-index: 2;
+    padding: 5px 10px;
+}
